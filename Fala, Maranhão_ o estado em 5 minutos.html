@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fala, Maranhão: o estado em 5 minutos</title>
+<meta name="claude:search" content="Site de apresentação da newsletter gratuita Fala, Maranhão, com notícias do estado em 5 minutos de leitura. Mostra as seções da edição, um exemplo de como o e-mail chega, como funciona e perguntas frequentes. Visual quente em tons de ferrugem, creme e laranja, com um sol nascendo de um envelope.">
+<style>
+:root{--paper:#f1dcc0;--paper2:#e8cba6;--ink:#2a120b;--mute:#62422f;--card:#fff5e6;--line:rgba(90,50,30,.22);--rust:#7a2410;--deep:#1a0a06;--flame:#ff8a2b;--sun:#ffb627;--red:#e4402c;--w:min(1080px,100% - 48px);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#1c0b07;--paper2:#26100a;--ink:#fff4e8;--mute:#cdaa99;--card:#2b140d;--line:rgba(255,230,210,.16)}}
+:root[data-theme="dark"]{--paper:#1c0b07;--paper2:#26100a;--ink:#fff4e8;--mute:#cdaa99;--card:#2b140d;--line:rgba(255,230,210,.16)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.55 "Helvetica Neue",Helvetica,Arial,"Liberation Sans",sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-weight:400;letter-spacing:-.04em;line-height:.98;margin:0}
+h2{font-size:clamp(40px,7vw,84px)}p{margin:0}
+a{color:inherit}.wrap{width:var(--w);margin:0 auto}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.dark{background:var(--deep);color:#fff4e8;--ink:#fff4e8;--mute:#d9b9a8;--line:rgba(255,230,210,.18)}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;padding-top:env(safe-area-inset-top,0px);color:#fff4e8;transition:background .3s,backdrop-filter .3s}
+nav.on{background:rgba(26,10,6,.82);backdrop-filter:blur(14px)}
+nav .wrap{display:flex;align-items:center;gap:28px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:22px;letter-spacing:-.03em;margin-right:auto}.brand b{font-weight:700}
+nav a.l{font-size:15px;text-decoration:none;opacity:.85}nav a.l:hover{opacity:1}
+.btn{display:inline-block;background:var(--sun);color:#2a120b;font-weight:700;text-decoration:none;padding:14px 26px;border-radius:99px;font-size:16px;letter-spacing:-.01em;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(255,150,40,.4)}
+@media(max-width:760px){nav a.l{display:none}}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:radial-gradient(120% 80% at 15% 0%,#8a2812 0,#3a1209 45%,#1a0a06 80%)}
+.glow{position:absolute;inset:-20%;background:radial-gradient(40% 30% at var(--mx,70%) var(--my,35%),rgba(255,140,40,.55),transparent 70%),radial-gradient(60% 18% at 50% 52%,rgba(255,190,100,.5),transparent 70%);filter:blur(30px);animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate3d(-3%,3%,0) scale(1.06)}}
+.hero .wrap{position:relative;padding:130px 0 72px;display:grid;gap:40px}
+.env{width:min(340px,62vw);justify-self:start;overflow:visible}
+.env .sun{transform-origin:170px 120px;animation:rise 1.6s cubic-bezier(.2,.8,.2,1) both .2s}
+@keyframes rise{from{transform:translateY(70px);opacity:0}}
+.env .rays{transform-origin:170px 120px;animation:spin 40s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.hero h1{font-size:clamp(46px,9.4vw,128px);max-width:11ch;font-weight:400}
+.hero p.sub{max-width:34em;font-size:clamp(18px,2.2vw,22px);color:#f3d8c4}
+.cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.cta small{color:#e7c6b2;font-size:15px}
+/* ticker */
+.tick{background:var(--sun);color:#2a120b;overflow:hidden;white-space:nowrap;border-block:1px solid #2a120b}
+.tick div{display:inline-block;padding:16px 0;font-size:22px;letter-spacing:-.02em;animation:mq 38s linear infinite}
+.tick span{margin:0 26px}.tick i{font-style:normal;color:var(--red)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* sections */
+section{padding:clamp(72px,11vw,150px) 0;position:relative}
+.alt{background:var(--paper2)}
+.lead{font-size:clamp(20px,2.4vw,26px);color:var(--mute);max-width:30em;margin-top:28px}
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,90px);align-items:center}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:56px;border-top:1px solid var(--line)}
+.nums div{padding:26px 18px 0 0}.nums b{display:block;font-size:clamp(64px,11vw,150px);font-weight:700;letter-spacing:-.06em;line-height:.9;background:linear-gradient(#eca82a,#8a2e14);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nums span{display:block;color:var(--mute);font-size:16px;margin-top:8px}
+/* phone */
+.phone{background:#1a0a06;border-radius:46px;padding:14px;box-shadow:0 40px 80px -30px rgba(120,40,10,.6);max-width:360px;margin-inline:auto;width:100%}
+.screen{background:var(--paper);border-radius:34px;padding:56px 18px 26px;display:grid;gap:12px;position:relative;min-height:420px}
+.screen:before{content:"";position:absolute;top:14px;left:50%;width:90px;height:24px;background:#1a0a06;border-radius:99px;transform:translateX(-50%)}
+.m{max-width:80%;padding:12px 16px;border-radius:20px;font-size:16px;line-height:1.35;opacity:0;transform:translateY(8px);transition:.5s}
+.m.in{opacity:1;transform:none}.q{background:var(--card);border:1px solid var(--line);border-bottom-left-radius:6px;color:var(--ink)}
+.a{background:var(--red);color:#fff;justify-self:end;border-bottom-right-radius:6px}
+/* edição */
+.ed{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,5vw,70px);margin-top:56px}
+@media(max-width:860px){.ed{grid-template-columns:1fr}}
+.tabs{display:grid;gap:0;align-content:start}
+.tab{all:unset;cursor:pointer;padding:20px 4px;border-bottom:1px solid var(--line);font-size:clamp(24px,3.2vw,36px);letter-spacing:-.03em;opacity:.55;transition:.25s,padding .25s}
+.tab:hover{opacity:.9}.tab[aria-selected=true]{opacity:1;padding-left:18px;border-left:6px solid var(--sun)}
+.mail{background:var(--card);color:var(--ink);border-radius:26px;padding:clamp(22px,4vw,42px);box-shadow:0 30px 70px -30px rgba(0,0,0,.6);min-height:360px}
+.dark .mail{--ink:#2a120b;--mute:#6d4c3d;--line:rgba(90,50,30,.18);background:#fffaf2}
+.mail h3{font-size:clamp(28px,3.6vw,40px);margin-bottom:10px}.mail .d{color:var(--mute);margin-bottom:22px}
+.mail article{border-top:1px solid var(--line);padding:18px 0}.mail article b{display:block;font-size:20px;letter-spacing:-.02em;margin-bottom:4px}.mail article span{color:var(--mute);font-size:16px}
+.mail .note{font-size:14px;color:var(--mute);margin-top:12px}
+/* passos + funil */
+.steps{list-style:none;padding:0;margin:56px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+.steps li{counter-increment:s;padding-top:22px;border-top:3px solid var(--ink);position:relative}
+.steps li:before{content:counter(s);position:absolute;top:-22px;left:0;width:42px;height:42px;border-radius:50%;background:var(--sun);color:#2a120b;display:grid;place-items:center;font-weight:700}
+.steps b{display:block;font-size:26px;letter-spacing:-.03em;margin:14px 0 4px;font-weight:700}.steps span{color:var(--mute);font-size:16px}
+.fun{display:grid;gap:10px;justify-items:center}
+.fun div{padding:20px 12px;text-align:center;border-radius:99px;color:#fff;font-size:20px;letter-spacing:-.02em;line-height:1.15}.fun small{display:block;font-size:14px;opacity:.9}
+.fun div:nth-child(1){width:100%;background:linear-gradient(90deg,#f7a02a,#ff7e2b)}.fun div:nth-child(2){width:86%;background:linear-gradient(90deg,#ffb627,#ee5b2c)}
+.fun div:nth-child(3){width:72%;background:#e4402c}.fun div:nth-child(4){width:58%;background:#8a2410}
+/* checklist */
+.chk{background:var(--card);border-radius:30px;padding:clamp(20px,4vw,40px);box-shadow:0 30px 60px -34px rgba(120,60,20,.5)}
+.chk label{display:flex;gap:16px;align-items:center;padding:18px 4px;border-bottom:1px solid var(--line);cursor:pointer;font-size:20px;letter-spacing:-.01em}
+.chk input{appearance:none;width:28px;height:28px;border-radius:8px;border:2px solid var(--red);flex:none;display:grid;place-items:center;transition:.2s;margin:0}
+.chk input:checked{background:var(--red)}.chk input:checked:after{content:"";width:8px;height:14px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.res{margin-top:22px;font-size:22px;letter-spacing:-.02em;min-height:34px;font-weight:700}.bar{height:6px;border-radius:9px;background:var(--line);margin-top:14px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--sun),var(--red));transition:width .35s}
+/* faq */
+details{border-bottom:1px solid var(--line);padding:24px 0}summary{cursor:pointer;font-size:clamp(22px,3vw,32px);letter-spacing:-.03em;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}summary:after{content:"+";color:var(--red);font-size:34px;line-height:1;transition:transform .3s}details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--mute);margin-top:14px;max-width:36em}
+/* final */
+.fin{background:radial-gradient(70% 60% at 50% 100%,#ff8a2b 0,#9b2e12 40%,#1a0a06 80%);color:#fff4e8;text-align:center;padding:clamp(90px,14vw,190px) 0 40px;overflow:hidden}
+.fin h2{font-size:clamp(56px,13vw,190px)}.fin p{margin:26px auto 36px;color:#f6dcc8;max-width:28em}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:clamp(80px,12vw,150px);font-size:15px;color:#efcfba;padding-top:22px;border-top:1px solid rgba(255,230,210,.25);text-align:left}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.m{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav id="nav"><div class="wrap">
+<a class="brand" href="#topo" aria-label="Fala, Maranhão">
+<svg width="34" height="34" viewBox="0 0 64 64" fill="none" stroke="#fff6e8" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8h40a6 6 0 016 6v26a6 6 0 01-6 6H30L16 58V46h-4a6 6 0 01-6-6V14a6 6 0 016-6Z"/><path d="M18 38a14 14 0 0128 0Z" fill="#ffb627" stroke="none"/><path d="M32 14v6M17 20l4 4M47 20l-4 4" stroke-width="4.5"/></svg>
+<span>fala, <b>maranhão</b></span></a>
+<a class="l" href="#edicao">Edição de exemplo</a><a class="l" href="#como">Como funciona</a><a class="l" href="#checagem">Antes de repassar</a><a class="l" href="#faq">Perguntas</a>
+<a class="btn" href="#assinar">Assinar grátis</a></div></nav>
+
+<header class="hero" id="topo"><div class="glow" id="glow"></div>
+<div class="wrap">
+<svg class="env" viewBox="0 0 340 260" aria-hidden="true">
+<g class="sun"><g class="rays" stroke="#ffb627" stroke-width="9" stroke-linecap="round"><path d="M170 10v26M95 36l16 20M245 36l-16 20M50 92l24 10M290 92l-24 10"/></g><path d="M100 130a70 70 0 01140 0Z" fill="#ffb627"/></g>
+<rect x="30" y="118" width="280" height="132" rx="18" fill="#fff4e4"/><path d="M38 134l132 82 132-82" fill="none" stroke="#e4402c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<h1>O Maranhão em 5 minutos, direto no seu e-mail.</h1>
+<p class="sub">Newsletter gratuita com o que aconteceu no estado, o que muda no seu bolso e o que rola na sua cidade. Texto curto, linguagem de conversa e link para quem quiser se aprofundar.</p>
+<div class="cta"><a class="btn" href="#assinar">Assinar grátis</a><small>Edições curtas: dá para ler no café, no ônibus ou na fila.</small></div>
+</div></header>
+
+<div class="tick" aria-hidden="true"><div id="mq"></div></div>
+
+<section class="alt"><div class="wrap split"><div>
+<h2>Informação do estado, sem enrolação.</h2>
+<p class="lead">Feita para quem vive, trabalha e investe no Maranhão e quer entender o que está acontecendo, sem perder tempo com texto longo, termo técnico ou título que engana.</p>
+<div class="nums"><div><b data-n="5">0</b><span>minutos de leitura</span></div><div><b data-n="3">0</b><span>notícias do estado</span></div><div><b data-n="1">0</b><span>aviso útil</span></div></div>
+</div>
+<div class="phone"><div class="screen" id="chat">
+<div class="m q">Bom dia! O que eu preciso saber hoje?</div><div class="m a">Três notícias do estado e um aviso útil.</div><div class="m q">Só isso?</div><div class="m a">Só o que importa. O resto fica no link.</div></div></div>
+</div></section>
+
+<section class="dark" id="edicao"><div class="wrap">
+<h2>Cinco seções, um só e-mail.</h2>
+<p class="lead">Toda edição segue o mesmo caminho, para você achar o que procura em poucos segundos. Escolha uma seção e veja como ela aparece.</p>
+<div class="ed"><div class="tabs" role="tablist" id="tabs"></div><div class="mail" id="mail" role="tabpanel" aria-live="polite"></div></div>
+</div></section>
+
+<section id="como"><div class="wrap">
+<h2>Como funciona.</h2>
+<ol class="steps"><li><b>Assinar</b><span>Cadastre seu e-mail pelo link da bio.</span></li><li><b>Receber</b><span>A newsletter chega na sua caixa de entrada.</span></li><li><b>Ler</b><span>Em 5 minutos, onde estiver.</span></li><li><b>Compartilhar</b><span>Mande para quem precisa saber.</span></li></ol>
+</div></section>
+
+<section class="alt"><div class="wrap split"><div>
+<h2>O nosso jeito de fazer.</h2>
+<p class="lead">Antes de chegar ao seu e-mail, cada informação passa por quatro etapas. Notícia que você entende começa por aqui.</p></div>
+<div class="fun"><div>Apurar<small>Fontes oficiais e veículos locais</small></div><div>Conferir<small>Checar antes de publicar</small></div><div>Resumir<small>Linguagem simples</small></div><div>Enviar<small>Direto no seu e-mail</small></div></div>
+</div></section>
+
+<section id="checagem"><div class="wrap split"><div>
+<h2>Essa notícia é verdade?</h2>
+<p class="lead">Boato costuma mexer com a emoção para ser repassado sem pensar. Marque o que você já fez antes de mandar no grupo da família.</p></div>
+<div class="chk" id="chk"><label><input type="checkbox">Li a matéria inteira</label><label><input type="checkbox">Sei quem publicou</label><label><input type="checkbox">A data é recente</label><label><input type="checkbox">Achei em outro veículo</label><label><input type="checkbox">Tem link da fonte original</label>
+<div class="bar"><i id="bar"></i></div><div class="res" id="res">Marque o que você já conferiu.</div></div>
+</div></section>
+
+<section class="alt" id="faq"><div class="wrap">
+<h2>Perguntas.</h2><div style="margin-top:48px">
+<details><summary>É grátis?</summary><p>Sim. Você assina grátis pelo link da bio do Instagram @falamaranhao.</p></details>
+<details><summary>Quanto tempo leva para ler?</summary><p>Cerca de 5 minutos. As edições são curtas, para ler no café, no ônibus ou na fila.</p></details>
+<details><summary>De onde vêm as informações?</summary><p>De fontes oficiais e veículos locais. Cada item tem link para a matéria completa, para quem quiser se aprofundar.</p></details>
+<details><summary>Para quem é a newsletter?</summary><p>Para quem tem pouco tempo para ler notícia, quer entender o que muda no bolso e gosta de ficar bem informado sobre o Maranhão.</p></details></div>
+</div></section>
+
+<section class="fin" id="assinar"><div class="wrap">
+<h2>Fala, Maranhão!</h2>
+<p>Assine grátis e receba o resumo do estado no seu e-mail. O cadastro é pelo link da bio.</p>
+<a class="btn" href="https://www.instagram.com/falamaranhao/" rel="noopener">Assinar grátis pelo link da bio</a>
+<footer><span>@falamaranhao</span><span>Arraste pro lado</span><span>2026</span></footer></div></section>
+
+<script>
+var S=[["Bom dia, MA","O que aconteceu no estado, em poucas linhas e com link.",[["TRE-MA diploma os eleitos de 2026","Governador, vice, senadores e deputados receberam o diploma na quinta (17)."],["Justiça limita gastos do Governo até 5/1","Liminar provisória: o Estado tem 72 horas para se manifestar."]]],
+["Dinheiro no bolso","O que muda em preços, serviços e oportunidades para quem vive e trabalha no Maranhão.",[["Orçamento de São Luís para 2027","Estimado em R$ 6,9 bilhões, com Saúde e Educação somando quase metade das despesas."]]],
+["Tá na cidade","Avisos, obras, prazos e tudo que impacta o seu dia.",[["Câmara de São Luís","A nova Lei de Zoneamento segue suspensa, sem prazo definido."]]],
+["Cultura e agenda","Boi, tambor, música e o que rola no fim de semana, da capital ao interior.",[["Emanuele Paz vence festival nacional","A cantora levou a categoria Música Mais Votada na Internet com forró maranhense."]]],
+["Você sabia?","Uma história do Maranhão para fechar a leitura com um sorriso.",[]]];
+var $=function(s){return document.querySelector(s)};
+$("#mq").innerHTML=(S.map(function(s){return "<span>"+s[0]+"</span><i>•</i>"}).join("")).repeat(8);
+var tabs=$("#tabs"),mail=$("#mail");
+S.forEach(function(s,i){var b=document.createElement("button");b.className="tab";b.setAttribute("role","tab");b.textContent=s[0];b.onclick=function(){show(i)};tabs.appendChild(b)});
+function show(i){var s=S[i];[].forEach.call(tabs.children,function(t,k){t.setAttribute("aria-selected",k==i)});
+mail.innerHTML="<h3>"+s[0]+"</h3><p class=d>"+s[1]+"</p>"+(s[2].map(function(a){return "<article><b>"+a[0]+"</b><span>"+a[1]+"</span></article>"}).join("")||"<article><span>Todo fim de edição traz uma curiosidade para você sair da leitura com um sorriso.</span></article>")+"<p class=note>Exemplo de como o item aparece no e-mail. Cada item tem link para a matéria completa.</p>"}
+show(0);
+var nav=$("#nav");function sc(){nav.classList.toggle("on",scrollY>40)}addEventListener("scroll",sc,{passive:true});sc();
+var g=$("#glow"),h=$(".hero");h.addEventListener("pointermove",function(e){var r=h.getBoundingClientRect();g.style.setProperty("--mx",((e.clientX-r.left)/r.width*100)+"%");g.style.setProperty("--my",((e.clientY-r.top)/r.height*100)+"%")});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);var t=e.target;
+if(t.dataset.n){var n=+t.dataset.n,k=0;var iv=setInterval(function(){k++;t.textContent=k;if(k>=n)clearInterval(iv)},260)}
+if(t.id=="chat"){[].forEach.call(t.children,function(m,i){setTimeout(function(){m.classList.add("in")},i*900)})}})},{threshold:.4});
+document.querySelectorAll("[data-n],#chat").forEach(function(e){io.observe(e)});
+var cb=document.querySelectorAll("#chk input"),M=["Marque o que você já conferiu.","Bom começo. Ainda faltam passos.","Quase lá: confira o que falta.","Falta pouco para repassar com segurança.","Só mais um: vale fechar a checagem.","Checou tudo. Agora pode repassar."];
+cb.forEach(function(c){c.onchange=function(){var n=[].filter.call(cb,function(x){return x.checked}).length;$("#bar").style.width=n/5*100+"%";$("#res").textContent=M[n]}});
+</script>
+</body>
+</html>

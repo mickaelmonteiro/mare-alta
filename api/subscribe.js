@@ -86,7 +86,12 @@ module.exports = async function handler(req, res) {
     }
 
     console.error('brevo_error', r.status, detail);
-    return res.status(502).json({ error: 'upstream' });
+    return res.status(502).json({
+      error: 'upstream',
+      brevo_status: r.status,
+      brevo_code: detail.code || null,
+      brevo_message: detail.message || null,
+    });
   } catch (err) {
     console.error('brevo_fetch_failed', err);
     return res.status(502).json({ error: 'upstream' });

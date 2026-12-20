@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Compass — Para onde o mundo aponta</title>
+<meta name="claude:search" content="Landing page em português de The Compass, uma newsletter brasileira gratuita sobre tecnologia, política, economia e mundo. O visitante lê como funciona, vê uma edição de exemplo, tira dúvidas e assina com o e-mail. Visual editorial em preto e branco com uma rosa dos ventos animada cuja agulha segue o cursor.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{--ink:#0A0A0A;--paper:#FAFAFA;--bg:#0A0A0A;--e:cubic-bezier(.2,.7,.1,1);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A0A0A}}
+:root[data-theme="dark"]{--bg:#0A0A0A}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 84px);height:100%}
+body{margin:0;background:var(--bg);color:var(--paper);font-family:'Newsreader',Georgia,'Times New Roman',serif;font-size:18px;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0;font-weight:400}a{color:inherit;text-decoration:none}i{font-style:italic}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:4px}
+.dk{background:var(--ink);color:var(--paper);--m:#A3A3A3;--l:rgba(255,255,255,.28)}
+.lt{background:var(--paper);color:var(--ink);--m:#555;--l:rgba(10,10,10,.9)}
+.w{max-width:1240px;margin:0 auto;padding:0 40px;position:relative}
+.sec{padding:clamp(80px,12vw,140px) 0;position:relative;overflow:hidden}
+.grid{position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 1px,transparent 1px 160px);pointer-events:none}
+.sub{color:var(--m);line-height:1.55;font-size:clamp(18px,2vw,22px);max-width:520px}
+.h2{font-size:clamp(42px,6vw,84px);line-height:1.02;letter-spacing:-.022em}
+.k{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--m)}
+/* motion */
+.ln{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em}
+.ln>span{display:block}
+.js .ln>span{transform:translateY(110%);transition:transform 1.15s var(--e) calc(var(--d,0)*110ms)}
+.js .go .ln>span,.js .in .ln>span,.js .ln.in>span{transform:none}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .9s var(--e) calc(var(--d,0)*100ms),transform .9s var(--e) calc(var(--d,0)*100ms)}
+.js .go .rv,.js .rv.in{opacity:1;transform:none}
+.rule{position:relative;padding-top:28px}
+.rule::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:var(--l);transform-origin:left;transition:transform 1.3s var(--e) calc(var(--d,0)*120ms)}
+.js .rule::before{transform:scaleX(0)}.js .rule.in::before{transform:none}
+/* nav */
+nav.n{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);transition:background .4s,backdrop-filter .4s}
+nav.n.sc{background:rgba(10,10,10,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.nb{display:flex;align-items:center;justify-content:space-between;height:76px}
+.lg{display:flex;align-items:center;gap:12px;font-size:26px}
+.lg svg{width:34px;height:34px}.nn{transform-origin:60px 60px;transform:rotate(calc(var(--sp,0)*1080deg))}
+.nl{display:flex;gap:38px;font-size:17px;color:#A3A3A3}.nl a{position:relative;transition:color .3s}.nl a:hover{color:#fff}
+.nl a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .4s var(--e)}.nl a:hover::after{transform:none}
+.pill{border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:11px 24px;font-size:16px;transition:background .3s,color .3s}.pill:hover{background:#fff;color:var(--ink)}
+.mb{display:none;background:none;border:0;color:inherit;width:44px;height:44px;cursor:pointer;padding:0}
+.mb span{display:block;height:1.5px;background:currentColor;margin:7px 10px;transition:transform .4s var(--e)}
+.mb[aria-expanded=true] span:first-child{transform:translateY(4px) rotate(45deg)}.mb[aria-expanded=true] span:last-child{transform:translateY(-4px) rotate(-45deg)}
+.bar{height:2px;background:#fff;transform-origin:left;transform:scaleX(var(--sp,0));opacity:.8}
+/* hero */
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;background:radial-gradient(820px 620px at 76% 50%,rgba(255,255,255,.1),transparent 62%),var(--ink)}
+.hg{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:130px 40px 40px}
+h1{font-size:clamp(56px,8.4vw,104px);line-height:1;letter-spacing:-.03em}
+.fm{display:flex;align-items:center;gap:8px;border-radius:999px;padding:6px 6px 6px 28px;max-width:600px;border:1px solid var(--l);transition:border-color .3s,box-shadow .3s}
+.fm:focus-within{border-color:currentColor;box-shadow:0 0 0 4px rgba(128,128,128,.18)}
+.in-{flex:1;min-width:0;background:transparent;border:0;outline:0;font:inherit;font-size:19px;color:inherit}
+.in-::placeholder{color:var(--m)}
+.btn{border:0;border-radius:999px;font:inherit;font-size:18px;padding:0 28px;height:56px;cursor:pointer;display:flex;align-items:center;gap:10px;white-space:nowrap;position:relative;overflow:hidden;transition:transform .3s var(--e)}
+.btn:hover{transform:translateY(-2px)}.btn svg{transition:transform .35s var(--e)}.btn:hover svg{transform:translateX(5px)}
+.dk .btn{background:var(--paper);color:var(--ink)}.lt .btn{background:var(--ink);color:var(--paper)}
+.msg{font-size:15px;color:var(--m);margin-top:16px;min-height:22px}.msg.err{color:#ff8a80}.lt .msg.err{color:#b3261e}
+.ok{display:flex;align-items:center;gap:14px;font-size:21px;padding:14px 0}
+.ok svg{flex:none}.ok path{stroke-dasharray:30;stroke-dashoffset:30;animation:dr .7s .15s var(--e) forwards}@keyframes dr{to{stroke-dashoffset:0}}
+.cw{display:flex;justify-content:center}.cw svg{width:100%;max-width:540px;overflow:visible}
+.dw{stroke-dasharray:1;stroke-dashoffset:1;animation:dw 2.2s .3s var(--e) forwards}@keyframes dw{to{stroke-dashoffset:0}}
+.fi{opacity:0;animation:fi 1.4s .9s forwards}@keyframes fi{to{opacity:1}}
+.rg{transform-origin:280px 280px;transform:rotate(calc(var(--sy,0)*.04deg))}
+#nd{transform-origin:280px 280px}
+.pts{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;border-top:1px solid var(--l);padding:22px 0 34px}
+.pts i{font-size:24px;margin-right:12px}
+.cue{position:absolute;left:50%;bottom:92px;width:1px;height:44px;background:linear-gradient(#fff,transparent);transform-origin:top;animation:cue 2.2s 2.4s infinite;opacity:0}
+@keyframes cue{0%{transform:scaleY(0);opacity:.7}60%{transform:scaleY(1);opacity:.7}100%{transform:scaleY(1);opacity:0}}
+/* sections */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:56px;margin-top:clamp(56px,8vw,96px)}
+.cols h3{font-size:clamp(32px,3.4vw,40px);margin:18px 0 14px}.cols p{color:var(--m);line-height:1.6;font-size:19px}
+.st{display:grid;grid-template-columns:repeat(3,1fr);gap:56px;margin-top:80px}
+.st b{display:block;font-weight:400;font-size:clamp(56px,7vw,92px);line-height:1;letter-spacing:-.03em}.st span{color:var(--m);font-size:18px}
+.pr{display:grid;grid-template-columns:88px 1fr 1.2fr;gap:28px;align-items:baseline;padding:34px 0;border-top:1px solid var(--l);transition:padding .5s var(--e),background .4s}
+.pr:last-child{border-bottom:1px solid var(--l)}.pr:hover{padding-left:20px;background:rgba(255,255,255,.04)}
+.pr i{font-size:clamp(44px,5vw,64px);line-height:1;transition:transform .5s var(--e)}.pr:hover i{transform:rotate(-8deg) scale(1.12)}
+.pr h3{font-size:clamp(30px,3.6vw,44px)}.pr p{color:var(--m);line-height:1.55}
+.stp{display:grid;grid-template-columns:repeat(3,1fr);gap:56px;margin-top:80px}
+.stp .n{width:52px;height:52px;border:1px solid var(--l);border-radius:50%;display:grid;place-items:center;font-size:22px;font-style:italic;margin-bottom:22px;transition:background .4s,color .4s}.stp>div:hover .n{background:var(--ink);color:var(--paper)}
+.stp h3{font-size:34px;margin-bottom:12px}.stp p{color:var(--m);line-height:1.6}
+.ed{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.mail{background:var(--paper);color:var(--ink);border-radius:6px;padding:38px 42px;max-width:600px;width:100%;justify-self:end;box-shadow:0 40px 120px rgba(255,255,255,.09);transition:transform .25s ease-out;will-change:transform}
+.mh{display:flex;flex-direction:column;align-items:center;gap:10px;padding-bottom:22px;border-bottom:2px solid var(--ink)}
+.mi{padding:22px 0;border-bottom:1px solid var(--ink)}.mi:last-child{border:0;padding-bottom:4px}.mi div{font-size:clamp(22px,2.4vw,27px);line-height:1.2;margin:8px 0}.mi p{font-size:16px;color:#555}.mi .k{font-size:12px;color:#555}
+.lk{display:inline-flex;align-items:center;gap:10px;margin-top:34px;font-size:19px;border-bottom:1px solid currentColor;padding-bottom:6px}
+.qa{border-top:1px solid var(--l)}.qa:last-child{border-bottom:1px solid var(--l)}
+.q{width:100%;background:none;border:0;color:inherit;font:inherit;font-size:clamp(22px,2.6vw,30px);text-align:left;padding:28px 0;display:flex;justify-content:space-between;gap:24px;cursor:pointer;align-items:center}
+.q::after{content:"+";font-size:36px;line-height:1;transition:transform .5s var(--e);flex:none}.q[aria-expanded=true]::after{transform:rotate(135deg)}
+.pn{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s var(--e)}.pn.o{grid-template-rows:1fr}.pn>div{overflow:hidden}.pn p{color:var(--m);line-height:1.6;max-width:640px;padding-bottom:28px}
+.cta{text-align:center}.cta .fm{margin:40px auto 0;text-align:left}
+.wm{position:absolute;right:-140px;top:-40px;width:700px;opacity:.08;pointer-events:none}
+footer{padding:44px 0 calc(44px + env(safe-area-inset-bottom,0px));border-top:1px solid rgba(255,255,255,.12)}
+.fo{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;font-size:16px;color:#A3A3A3}.fo a:hover{color:#fff}
+@media(max-width:860px){
+.w{padding:0 24px}.hg{grid-template-columns:1fr;padding:112px 24px 24px;gap:28px}.cw svg{max-width:380px}.cue{display:none}
+.two,.ed{grid-template-columns:1fr;gap:44px}.cols,.st,.stp{grid-template-columns:1fr;gap:44px}.mail{justify-self:center;padding:28px 24px}
+.pr{grid-template-columns:56px 1fr;gap:6px 18px}.pr p{grid-column:2}
+.nl,.nb>.pill{display:none}.mb{display:block}
+.mn{position:fixed;inset:0;background:rgba(10,10,10,.97);z-index:40;display:flex;flex-direction:column;justify-content:center;gap:26px;padding:0 24px;font-size:42px;clip-path:circle(0 at calc(100% - 40px) 40px);transition:clip-path .7s var(--e)}.mn.o{clip-path:circle(150% at calc(100% - 40px) 40px)}}
+@media(min-width:861px){.mn{display:none}}
+@media(max-width:520px){.fm{flex-direction:column;align-items:stretch;border-radius:28px;padding:10px}.in-{padding:14px 16px;font-size:18px}.btn{justify-content:center}.pts{gap:10px}.pts i{font-size:20px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.js .rv,.js .ln>span{opacity:1;transform:none}.js .rule::before{transform:none}.dw{stroke-dashoffset:0}.fi{opacity:1}}
+
+/* refinamentos */
+::selection{background:#FAFAFA;color:#0A0A0A}.lt ::selection{background:#0A0A0A;color:#FAFAFA}
+html{scrollbar-width:thin;scrollbar-color:#555 #0A0A0A}
+body::after{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.grid::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.26) 0 1px,transparent 1px 160px);-webkit-mask:radial-gradient(300px circle at var(--mx,-999px) var(--my,-999px),#000,transparent);mask:radial-gradient(300px circle at var(--mx,-999px) var(--my,-999px),#000,transparent)}
+.grid::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,-999px) var(--my,-999px),rgba(255,255,255,.07),transparent 70%)}
+.hero::before,.hero::after{content:"";position:absolute;width:15px;height:15px;opacity:.45;z-index:1;pointer-events:none;background:linear-gradient(#fff,#fff) center/1px 100% no-repeat,linear-gradient(#fff,#fff) center/100% 1px no-repeat}
+.hero::before{left:20px;top:100px}.hero::after{right:20px;top:100px}
+.nl a.on{color:#fff}.nl a.on::after{transform:none}
+.nl a::before{content:"";position:absolute;left:-14px;top:50%;width:5px;height:5px;margin-top:-2.5px;border-radius:50%;background:#fff;transform:scale(0);transition:transform .4s var(--e)}.nl a.on::before{transform:scale(1)}
+.rg2 circle{transform-origin:280px 280px;animation:sp 120s linear infinite}@keyframes sp{to{transform:rotate(-360deg)}}
+#nd{filter:drop-shadow(0 0 14px rgba(255,255,255,.35))}
+#cs{transition:transform .5s ease-out;will-change:transform}
+#cs text{transition:fill-opacity .3s}
+.btn::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 30%,rgba(128,128,128,.4) 50%,transparent 70%);transform:translateX(-120%)}.btn:hover::after{transform:translateX(120%);transition:transform .8s var(--e)}
+.btn,.pill{will-change:transform}
+.pts>span{transition:transform .5s var(--e);cursor:default}.pts>span:hover{transform:translateY(-4px)}.pts i{display:inline-block;transition:transform .5s var(--e)}.pts>span:hover i{transform:rotate(-10deg) scale(1.15)}
+.rule::before{transition:transform 1.3s var(--e) calc(var(--d,0)*120ms),height .4s}.rule:hover::before{height:3px}
+.cols h3{transition:transform .6s var(--e)}.cols .rule:hover h3{transform:translateX(10px)}.cols .k{display:block;transition:letter-spacing .6s var(--e)}.cols .rule:hover .k{letter-spacing:.4em}
+.mail{position:relative}.mail::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(380px circle at var(--gx,50%) var(--gy,0%),rgba(10,10,10,.07),transparent 60%);opacity:0;transition:opacity .4s}.mail:hover::after{opacity:1}
+.lk{background:linear-gradient(currentColor,currentColor) left bottom/100% 1px no-repeat;border:0;transition:background-size .5s var(--e),gap .4s var(--e)}.lk:hover{gap:16px}
+.fo a{background:linear-gradient(currentColor,currentColor) left bottom/0 1px no-repeat;padding-bottom:3px;transition:background-size .4s var(--e),color .3s}.fo a:hover{background-size:100% 1px}
+.wm{transform-origin:50% 50%;transform:rotate(calc(var(--sy,0)*.03deg))}
+.hero .sub{text-wrap:pretty}h1,.h2{text-wrap:balance}
+@media(max-width:860px){.hero::before,.hero::after{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="lg" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="none" stroke="currentColor" stroke-width="5"/><g class="nn"><polygon points="60,14 70,60 50,60" fill="currentColor"/><polygon points="60,106 70,60 50,60" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/></g></symbol><symbol id="ar" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></symbol></defs></svg>
+
+<nav class="n" id="nav"><div class="w nb"><a href="#topo" class="lg"><svg aria-hidden="true"><use href="#lg"/></svg>The Compass</a>
+<div class="nl"><a href="#como">Como funciona</a><a href="#edicao">A edição</a></div>
+<a href="#assinar" class="pill">Assinar grátis</a><button class="mb" id="mb" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span></button></div><div class="bar"></div></nav>
+<div class="mn" id="mn"><a href="#como">Como funciona</a><a href="#edicao">A edição</a><a href="#assinar"><i>Assinar grátis</i></a></div>
+
+<main id="topo">
+<section class="hero dk" id="hero"><div class="grid"></div>
+<div class="w hg go" style="width:100%">
+<div><span class="k rv" style="--d:0;display:block;margin-bottom:28px">Newsletter brasileira · Grátis</span><h1><span class="ln" style="--d:1"><span>Para onde</span></span><span class="ln" style="--d:2"><span>o mundo</span></span><span class="ln" style="--d:3"><span><i>aponta.</i></span></span></h1>
+<p class="sub rv" style="--d:5;margin-top:30px">Tecnologia, política e economia explicadas com clareza. As notícias que importam, direto no seu e-mail.</p>
+<div class="rv" style="--d:6;margin-top:34px"><form class="fm" novalidate><label class="sr" for="e1" style="position:absolute;left:-9999px">Seu e-mail</label><input id="e1" class="in-" type="email" autocomplete="email" placeholder="seu melhor e-mail"><button class="btn" type="submit">Assinar grátis<svg width="18" height="18" aria-hidden="true"><use href="#ar"/></svg></button></form><p class="msg" role="status">Grátis. Sem spam. Cancele quando quiser.</p></div></div>
+<div class="cw rv" style="--d:3"><svg id="cs" viewBox="0 0 560 560" role="img" aria-label="Rosa dos ventos cuja agulha acompanha o cursor" style="color:#FAFAFA">
+<defs><radialGradient id="gl"><stop offset="0" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><circle cx="280" cy="280" r="270" fill="url(#gl)"/>
+<circle class="dw" pathLength="1" cx="280" cy="280" r="268" fill="none" stroke="currentColor"/>
+<g class="rg fi"><circle cx="280" cy="280" r="252" fill="none" stroke="currentColor" stroke-opacity=".6" stroke-width="9" stroke-dasharray="1.6 20.2"/></g>
+<g class="rg2 fi"><circle cx="280" cy="280" r="206" fill="none" stroke="currentColor" stroke-opacity=".4" stroke-width="5" stroke-dasharray="1 17.9"/></g><g class="fi"><circle cx="280" cy="280" r="232" fill="none" stroke="currentColor" stroke-opacity=".25"/><circle cx="280" cy="280" r="160" fill="none" stroke="currentColor" stroke-opacity=".22" stroke-dasharray="2 9"/><circle cx="280" cy="280" r="96" fill="none" stroke="currentColor" stroke-opacity=".35"/><path d="M48 280H512M280 48V512" stroke="currentColor" stroke-opacity=".2"/>
+<g font-family="Newsreader,Georgia,serif" font-size="30" fill="currentColor" text-anchor="middle" font-style="italic"><text x="280" y="74">N</text><text x="490" y="290">L</text><text x="280" y="506">S</text><text x="70" y="290">O</text></g></g>
+<g id="nd"><polygon points="280,104 312,280 248,280" fill="currentColor"/><polygon points="280,456 312,280 248,280" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></g>
+<circle cx="280" cy="280" r="9" fill="#0A0A0A" stroke="currentColor" stroke-width="2.5"/></svg></div></div>
+<div class="cue"></div>
+<div class="w rv" style="--d:7;width:100%"><div class="pts"><span><i>N</i><span class="k">Tecnologia</span></span><span><i>L</i><span class="k">Política</span></span><span><i>S</i><span class="k">Economia</span></span><span><i>O</i><span class="k">Mundo</span></span></div></div>
+</section>
+
+<section class="sec lt" id="como"><div class="w">
+<div class="two o"><div><span class="k rv" style="display:block;margin-bottom:26px">Por que a The Compass</span><h2 class="h2"><span class="ln" style="--d:0"><span>Menos ruído.</span></span><span class="ln" style="--d:1"><span>Mais <i>direção.</i></span></span></h2></div><p class="sub rv" style="--d:2">Em vez de mais uma enxurrada de manchetes, um guia para entender o que mudou e por que isso importa para você.</p></div>
+<div class="cols"><div class="rule o" style="--d:0"><span class="k">01</span><h3>Curadoria</h3><p>Selecionamos o que realmente muda o seu dia, sem repetir o que você já viu em dez lugares.</p></div><div class="rule o" style="--d:1"><span class="k">02</span><h3>Contexto</h3><p>Cada notícia vem com o porquê: o que aconteceu, quem decidiu e o que vem a seguir.</p></div><div class="rule o" style="--d:2"><span class="k">03</span><h3>Clareza</h3><p>Texto direto, em português claro, feito para ler com calma e entender de verdade.</p></div></div>
+</div></section>
+
+<section class="sec dk" id="edicao"><div class="grid"></div><div class="w ed">
+<div><span class="k rv" style="display:block;margin-bottom:26px">A edição</span><h2 class="h2 o" style="font-size:clamp(42px,5.4vw,76px)"><span class="ln"><span>Veja como chega</span></span><span class="ln" style="--d:1"><span>na sua <i>caixa</i></span></span><span class="ln" style="--d:2"><span><i>de entrada.</i></span></span></h2>
+<p class="sub rv" style="--d:2;margin-top:26px">Cada edição reúne as principais notícias de tecnologia, política, economia e mundo, com o contexto de cada uma.</p><a href="#assinar" class="lk rv" style="--d:3">Quero receber<svg width="18" height="18" aria-hidden="true"><use href="#ar"/></svg></a></div>
+<div class="mail rv" id="mail" style="--d:2"><div class="mh"><svg width="34" height="34" aria-hidden="true"><use href="#lg"/></svg><span style="font-size:36px;line-height:1">The Compass</span><span class="k">Edição de exemplo</span></div>
+<div class="mi"><span class="k">Tecnologia</span><div>Câmara aprova regras para as big techs</div><p>O PL dos Mercados Digitais segue para o Senado.</p></div>
+<div class="mi"><span class="k">Economia</span><div>Selic fica em 13,75% e 2026 termina sem novo corte</div><p>A decisão do Copom foi unânime.</p></div>
+<div class="mi"><span class="k">Política</span><div>Congresso corre contra o recesso</div><p>Orçamento de 2027 e ajuste fiscal dominam a última semana.</p></div></div>
+</div></section>
+
+<section class="sec lt cta" id="assinar"><svg class="wm" viewBox="0 0 560 560" aria-hidden="true" style="color:#0A0A0A"><circle cx="280" cy="280" r="268" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="280" cy="280" r="252" fill="none" stroke="currentColor" stroke-width="9" stroke-dasharray="1.6 20.2"/><circle cx="280" cy="280" r="160" fill="none" stroke="currentColor" stroke-dasharray="2 9"/><polygon points="280,104 312,280 248,280" fill="currentColor"/><polygon points="280,456 312,280 248,280" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+<div class="w"><span class="k rv" style="display:block;margin-bottom:26px">Comece hoje</span><h2 class="o" style="font-size:clamp(56px,9vw,128px);line-height:1;letter-spacing:-.03em"><span class="ln"><span>Encontre o</span></span><span class="ln" style="--d:1"><span>seu <i>norte.</i></span></span></h2>
+<p class="sub rv" style="--d:2;margin:30px auto 0">Assine grátis e receba as notícias que importam, direto no seu e-mail.</p>
+<div class="rv" style="--d:3"><form class="fm" novalidate><label for="e2" style="position:absolute;left:-9999px">Seu e-mail</label><input id="e2" class="in-" type="email" autocomplete="email" placeholder="seu melhor e-mail"><button class="btn" type="submit">Assinar grátis<svg width="18" height="18" aria-hidden="true"><use href="#ar"/></svg></button></form><p class="msg" role="status">Grátis. Sem spam. Cancele quando quiser.</p></div></div></section>
+</main>
+
+<footer class="dk"><div class="w fo"><span class="lg" style="color:#FAFAFA;font-size:22px"><svg style="width:28px;height:28px" aria-hidden="true"><use href="#lg"/></svg>The Compass</span><span style="display:flex;gap:28px"><a href="#topo">Privacidade</a><a href="#topo">Contato</a><a href="#topo">Instagram</a></span><span>© 2026 The Compass</span></div></footer>
+
+<script>
+(function(){
+var d=document,R=d.documentElement,rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// scroll: progress, nav, parallax
+var nav=d.getElementById('nav');
+function sc(){var y=scrollY,h=R.scrollHeight-innerHeight;R.style.setProperty('--sp',h>0?Math.min(1,y/h):0);R.style.setProperty('--sy',y);nav.classList.toggle('sc',y>20)}
+addEventListener('scroll',sc,{passive:true});sc();
+// reveal + count-up
+function cnt(el){var n=+el.dataset.n,t0=performance.now();(function f(t){var p=Math.min(1,(t-t0)/1500);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-n]').forEach(function(c){if(!rm)cnt(c)});io.unobserve(e.target)}})},{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+d.querySelectorAll('.rv,.o').forEach(function(e){if(!e.closest('.hg'))io.observe(e)});
+// compass needle: spring that follows pointer, idles with a gentle sway
+var tx=[].slice.call(d.querySelectorAll('#cs text')),nd=d.getElementById('nd'),cs=d.getElementById('cs'),a=-120,v=0,px=null,py=0,last=0,vis=true;
+if(rm){nd.style.transform='rotate(0deg)'}else{
+new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(d.getElementById('hero'));
+addEventListener('pointermove',function(e){px=e.clientX;py=e.clientY;last=performance.now()},{passive:true});
+(function tick(ts){if(vis){var t;if(px===null||ts-last>2600){t=Math.sin(ts/1500)*14+Math.sin(ts/420)*3}else{var r=cs.getBoundingClientRect();t=Math.atan2(py-(r.top+r.height/2),px-(r.left+r.width/2))*180/Math.PI+90}
+var df=((t-a+540)%360+360)%360-180;v+=df*.055;v*=.84;a+=v;nd.style.transform='rotate('+a+'deg)';var h=((a%360)+360)%360;tx.forEach(function(x,i){var q=Math.abs(h-i*90);q=Math.min(q,360-q);x.setAttribute('fill-opacity',(.35+.65*Math.max(0,1-q/38)).toFixed(2))})}requestAnimationFrame(tick)})(0)}
+// edition card tilt
+var m=d.getElementById('mail');
+if(!rm&&matchMedia('(hover:hover)').matches){m.addEventListener('pointermove',function(e){var r=m.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;m.style.transform='perspective(900px) rotateY('+x*7+'deg) rotateX('+-y*7+'deg)'});m.addEventListener('pointerleave',function(){m.style.transform=''})}
+// mobile menu
+var mb=d.getElementById('mb'),mn=d.getElementById('mn');
+function tg(o){mb.setAttribute('aria-expanded',o);mn.classList.toggle('o',o);d.body.style.overflow=o?'hidden':''}
+mb.onclick=function(){tg(mb.getAttribute('aria-expanded')!=='true')};mn.querySelectorAll('a').forEach(function(l){l.onclick=function(){tg(false)}});
+addEventListener('keydown',function(e){if(e.key==='Escape')tg(false)});
+// faq
+d.querySelectorAll('.q').forEach(function(b){b.onclick=function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',!o);b.nextElementSibling.classList.toggle('o',!o)}});
+// forms
+d.querySelectorAll('.fm').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var i=f.querySelector('input'),msg=f.nextElementSibling,b=f.querySelector('button');
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(i.value.trim())){msg.textContent='Digite um e-mail válido, como nome@exemplo.com.';msg.className='msg err';i.focus();return}
+b.textContent='Enviando…';b.disabled=true;
+setTimeout(function(){f.outerHTML='<div class="ok" style="justify-content:'+(f.closest('.cta')?'center':'flex-start')+'"><svg width="32" height="32" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Pronto! Confirme a assinatura no seu e-mail.</span></div>';msg.textContent='Se não chegar em alguns minutos, olhe a caixa de spam.';msg.className='msg'},700)})});
+
+// refinamentos
+var hv=matchMedia('(hover:hover)').matches&&!rm;
+[d.getElementById('hero'),d.getElementById('edicao')].forEach(function(sc){var g=sc.querySelector('.grid');sc.addEventListener('pointermove',function(e){var r=sc.getBoundingClientRect();g.style.setProperty('--mx',e.clientX-r.left+'px');g.style.setProperty('--my',e.clientY-r.top+'px')},{passive:true});sc.addEventListener('pointerleave',function(){g.style.setProperty('--mx','-999px')})});
+if(hv){
+d.getElementById('hero').addEventListener('pointermove',function(e){cs.style.transform='perspective(1000px) rotateY('+(e.clientX/innerWidth-.5)*9+'deg) rotateX('+-(e.clientY/innerHeight-.5)*9+'deg)'},{passive:true});
+d.getElementById('hero').addEventListener('pointerleave',function(){cs.style.transform=''});
+d.querySelectorAll('.btn,.pill').forEach(function(b){b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+(e.clientX-r.left-r.width/2)*.18+'px,'+(e.clientY-r.top-r.height/2)*.3+'px)'});b.addEventListener('pointerleave',function(){b.style.transform=''})});
+m.addEventListener('pointermove',function(e){var r=m.getBoundingClientRect();m.style.setProperty('--gx',(e.clientX-r.left)+'px');m.style.setProperty('--gy',(e.clientY-r.top)+'px')})}
+var ls=[].slice.call(d.querySelectorAll('.nl a'));
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)ls.forEach(function(l){l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id)})})},{threshold:.45});
+['como','edicao','assinar'].forEach(function(id){so.observe(d.getElementById(id))});
+})();
+</script>
+</body>
+</html>
